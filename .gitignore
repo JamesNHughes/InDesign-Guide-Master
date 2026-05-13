@@ -1,0 +1,12 @@
+# Python virtual env
+.venv/
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Patch scripts
+patch_*.ps1
